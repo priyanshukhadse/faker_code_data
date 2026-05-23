@@ -1,0 +1,101 @@
+order_id,customer_name,restaurant_name,order_amount,delivery_status,city,order_time
+1,Baghyawati Bedi,Pizza Point,360,Cancelled,Begusarai,2026-05-13 08:15:05.940133
+2,Laksh Bhardwaj,Pizza Point,472,Delivered,Mahbubnagar,2026-05-22 23:51:29.337202
+3,Qushi Vasa,Food Court,1137,Out for Delivery,Salem,2026-05-11 07:37:52.628623
+4,Bina Patil,Biryani House,175,Preparing,Amroha,2026-05-18 21:36:27.896834
+5,Waida Atwal,Food Court,240,Preparing,Rourkela,2026-05-10 10:04:45.348001
+6,Victor Sarna,Food Court,1154,Cancelled,Haldia,2026-05-03 06:33:25.288023
+7,Jacob Chaudhuri,Pizza Point,975,Out for Delivery,Vellore,2026-05-15 00:19:03.550603
+8,Manan Chada,Burger Hub,326,Out for Delivery,Guna,2026-05-21 12:15:54.617931
+9,Chaman Narayanan,Burger Hub,899,Delivered,Jamalpur,2026-05-13 21:05:56.173477
+10,Yug Kalla,Biryani House,825,Out for Delivery,Dhule,2026-05-04 10:11:07.625982
+11,Joshua Baral,Pizza Point,630,Out for Delivery,Sultan Pur Majra,2026-05-18 04:34:31.809394
+12,Udant Dugal,Burger Hub,997,Delivered,Kochi,2026-05-13 01:23:50.571948
+13,Gauri Badal,Pizza Point,490,Out for Delivery,Rewa,2026-05-11 19:49:31.517223
+14,Ekbal Malhotra,Food Court,900,Preparing,Malegaon,2026-05-03 21:40:38.832536
+15,Frederick Sheth,Food Court,529,Preparing,Bilaspur,2026-05-15 21:12:25.869145
+16,Aadhya Iyengar,Biryani House,668,Delivered,Bhusawal,2026-05-08 11:59:17.976070
+17,Adweta Chokshi,Food Court,761,Out for Delivery,Ludhiana,2026-05-19 08:45:07.643278
+18,Quincy Lad,Pizza Point,798,Preparing,Cuttack,2026-05-18 23:41:26.958333
+19,Farhan Apte,Burger Hub,904,Preparing,Begusarai,2026-05-20 09:35:03.371294
+20,Oliver Loke,Biryani House,1094,Cancelled,Vijayawada,2026-05-08 12:31:04.009852
+21,Theodore Manda,Burger Hub,879,Cancelled,Tiruppur,2026-05-22 01:42:38.080267
+22,Faris Parekh,Pizza Point,1143,Delivered,Indore,2026-05-04 19:19:39.256752
+23,Hritik Buch,Biryani House,689,Cancelled,Gopalpur,2026-05-04 07:26:12.269002
+24,Ishani Chaudhari,Pizza Point,499,Delivered,Kota,2026-05-04 06:17:57.590456
+25,Pranit Edwin,Pizza Point,1097,Preparing,Kanpur,2026-05-22 19:03:20.923571
+26,Gopal Garde,Pizza Point,183,Out for Delivery,Sultan Pur Majra,2026-05-18 14:31:34.051551
+27,Faraj Kata,Food Court,1105,Out for Delivery,Kulti,2026-05-06 15:25:05.664387
+28,Dayita Swaminathan,Food Court,795,Cancelled,North Dumdum,2026-05-20 17:26:51.495303
+29,Aradhana Soman,Burger Hub,466,Out for Delivery,Gandhidham,2026-05-23 13:43:21.639565
+30,Wriddhish Bassi,Food Court,738,Preparing,Gwalior,2026-05-01 17:05:20.496228
+31,Urmi Zacharia,Burger Hub,589,Preparing,Nagaon,2026-05-14 08:04:33.071686
+32,Charita Chandra,Food Court,1024,Out for Delivery,Bettiah,2026-05-20 17:54:21.881584
+33,Gaurangi Das,Burger Hub,201,Delivered,Gurgaon,2026-05-23 02:18:14.217231
+34,Sarthak Sabharwal,Food Court,1197,Out for Delivery,Aligarh,2026-05-14 13:45:02.879726
+35,Chavvi Varghese,Food Court,386,Out for Delivery,Patiala,2026-05-19 06:24:43.470067
+36,Warda Shah,Pizza Point,924,Cancelled,Asansol,2026-05-16 13:10:50.044660
+37,Aishani Thakkar,Biryani House,845,Preparing,Jhansi,2026-05-21 03:44:10.360669
+38,Turvi Dubey,Pizza Point,1089,Out for Delivery,Salem,2026-05-20 06:54:49.942492
+39,Yashodhara Sampath,Food Court,319,Delivered,Ghaziabad,2026-05-21 20:28:20.357102
+40,Rachana Prabhakar,Burger Hub,875,Preparing,Purnia,2026-05-21 05:47:33.006466
+41,George Murty,Biryani House,370,Out for Delivery,Kumbakonam,2026-05-12 20:54:17.074991
+42,Kashvi Sachar,Burger Hub,584,Preparing,Gaya,2026-05-05 15:38:28.105851
+43,Chatura Cherian,Food Court,282,Out for Delivery,Rajahmundry,2026-05-15 19:46:43.655149
+44,Noah Rout,Pizza Point,496,Out for Delivery,Parbhani,2026-05-01 11:02:40.615730
+45,Anika Konda,Biryani House,1115,Out for Delivery,Shivpuri,2026-05-11 01:17:45.711595
+46,Abdul Sampath,Pizza Point,829,Preparing,Gurgaon,2026-05-09 17:09:58.022470
+47,Aarav Kamdar,Burger Hub,367,Cancelled,Nizamabad,2026-05-05 06:05:30.845792
+48,Vasatika De,Burger Hub,216,Delivered,Cuttack,2026-05-11 14:00:27.555638
+49,Xiti Saraf,Food Court,254,Out for Delivery,Asansol,2026-05-03 10:46:52.145375
+50,Kashvi Acharya,Food Court,914,Out for Delivery,Pudukkottai,2026-05-11 05:07:15.816284
+51,Faris Sani,Pizza Point,1160,Delivered,Navi Mumbai,2026-05-08 03:42:19.911636
+52,Hemang Verma,Food Court,703,Out for Delivery,Warangal,2026-05-17 03:15:04.975039
+53,Jason Kapur,Burger Hub,1067,Out for Delivery,Katihar,2026-05-14 12:52:48.825191
+54,Wahab Varty,Biryani House,416,Cancelled,Phusro,2026-05-13 00:15:12.995648
+55,Nisha Guha,Biryani House,298,Out for Delivery,Jamalpur,2026-05-17 16:00:17.149007
+56,Ayush Patla,Burger Hub,950,Delivered,Faridabad,2026-05-12 20:15:38.597215
+57,Wishi Bera,Biryani House,863,Preparing,Ulhasnagar,2026-05-02 21:24:02.300254
+58,Prisha Yohannan,Food Court,392,Cancelled,Unnao,2026-05-05 19:37:18.628602
+59,Lakshmi Gulati,Burger Hub,721,Out for Delivery,Hyderabad,2026-05-05 15:15:35.535412
+60,Yochana Kuruvilla,Biryani House,676,Delivered,Korba,2026-05-05 06:40:23.465345
+61,Pallavi Mallick,Biryani House,164,Cancelled,Muzaffarnagar,2026-05-04 00:12:33.935478
+62,Tanay Kapur,Biryani House,1091,Preparing,Amravati,2026-05-02 03:51:27.072632
+63,Vincent Rana,Burger Hub,542,Cancelled,Sonipat,2026-05-19 18:44:13.537314
+64,Janya Kadakia,Food Court,341,Out for Delivery,Katihar,2026-05-22 16:26:20.864733
+65,Warhi Oommen,Food Court,466,Preparing,Singrauli,2026-05-14 15:58:51.486588
+66,Umang Walla,Food Court,328,Cancelled,Phusro,2026-05-08 15:13:58.741336
+67,Samaksh Jayaraman,Pizza Point,557,Cancelled,Madanapalle,2026-05-20 20:08:55.791004
+68,Madhavi Dube,Biryani House,712,Cancelled,Giridih,2026-05-12 00:28:05.429177
+69,Jeet Sharma,Food Court,723,Cancelled,Raurkela Industrial Township,2026-05-01 00:05:32.879095
+70,Netra Yadav,Biryani House,910,Cancelled,Kishanganj,2026-05-08 05:51:13.133538
+71,Ekani Thakur,Biryani House,179,Out for Delivery,Berhampur,2026-05-09 16:11:57.836183
+72,Amrita Sinha,Biryani House,413,Preparing,Gwalior,2026-05-18 10:01:44.540020
+73,Farhan Goyal,Pizza Point,829,Cancelled,Salem,2026-05-09 16:35:25.631734
+74,Kashvi Anand,Pizza Point,800,Cancelled,Dhule,2026-05-15 08:17:22.815304
+75,Theodore Comar,Pizza Point,830,Cancelled,Navi Mumbai,2026-05-17 20:52:28.230038
+76,Saumya Sachar,Pizza Point,372,Cancelled,Nellore,2026-05-13 20:24:40.090437
+77,Chavvi Pant,Biryani House,237,Delivered,Khandwa,2026-05-05 22:21:49.485286
+78,Mohammed Deep,Biryani House,1086,Cancelled,Jhansi,2026-05-18 04:40:21.697481
+79,Kiaan Gokhale,Burger Hub,529,Out for Delivery,Satna,2026-05-17 11:49:20.014014
+80,Rachita Choudhary,Pizza Point,1063,Preparing,Gandhidham,2026-05-19 16:50:19.297645
+81,Avi Uppal,Food Court,1096,Cancelled,Kolhapur,2026-05-10 08:52:02.074882
+82,Ubika Dewan,Food Court,729,Out for Delivery,Warangal,2026-05-03 12:56:13.971292
+83,Rishi Misra,Pizza Point,976,Cancelled,Mirzapur,2026-05-10 02:56:21.752273
+84,Zehaan Keer,Pizza Point,1169,Preparing,Indore,2026-05-20 19:19:47.536348
+85,Vasana Sarkar,Food Court,167,Delivered,Sambalpur,2026-05-22 04:11:55.500331
+86,Oviya Naidu,Pizza Point,411,Cancelled,Deoghar,2026-05-12 18:54:02.924677
+87,Anmol Kapoor,Food Court,317,Delivered,Baranagar,2026-05-10 16:09:11.791935
+88,Krishna Master,Biryani House,362,Delivered,Berhampur,2026-05-13 15:24:47.629003
+89,Darika Barman,Food Court,255,Cancelled,Ambattur,2026-05-04 01:10:50.653767
+90,Varsha Krishnamurthy,Biryani House,1100,Preparing,Bikaner,2026-05-22 17:15:24.371079
+91,Wahab Natarajan,Burger Hub,325,Out for Delivery,Eluru,2026-05-13 13:51:32.603161
+92,Aditya Karan,Pizza Point,934,Out for Delivery,Akola,2026-05-13 07:42:03.257002
+93,Warjas Sura,Biryani House,338,Preparing,Thane,2026-05-15 02:28:19.462134
+94,Xavier Sundaram,Burger Hub,885,Cancelled,Farrukhabad,2026-05-16 09:53:27.338361
+95,Chaman Wadhwa,Pizza Point,970,Preparing,Jalandhar,2026-05-13 07:42:52.706234
+96,Ekani Dua,Food Court,670,Cancelled,Bhalswa Jahangir Pur,2026-05-01 16:05:14.947592
+97,Shaurya Vasa,Pizza Point,666,Cancelled,Pudukkottai,2026-05-12 17:04:00.096448
+98,Abhimanyu Ramesh,Burger Hub,1034,Cancelled,Tiruppur,2026-05-20 13:53:39.996707
+99,Mitesh Lall,Food Court,574,Cancelled,Madurai,2026-05-16 10:36:15.773384
+100,Jagdish Ramakrishnan,Biryani House,593,Cancelled,Nagercoil,2026-05-16 05:23:59.344892
